@@ -177,7 +177,7 @@ Known limitations (good next steps before any real deployment):
 ## 👨‍💻 Author
 
 **<Your Name>**
-GitHub: [@your-username](https://github.com/your-username) · LinkedIn: [your-profile](https://linkedin.com/in/your-profile)
+GitHub: [@Jagadeeshd06](https://github.com/Jagadeeshd06) · LinkedIn: [Jagadeesh Babu Daggupati]([https://linkedin.com/in/your-profile](https://www.linkedin.com/in/jagadeesh-babu-daggupati-179513273/))
 
 ## 📄 License
 
