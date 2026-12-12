@@ -1,0 +1,41 @@
+<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Site.Master.cs" Inherits="SmartCampusSystem.SiteMaster" %>
+<!DOCTYPE html>
+<html>
+<head runat="server">
+    <meta charset="utf-8" />
+    <title>Smart Campus System</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.2.3/css/bootstrap.min.css" />
+    <link rel="manifest" href="/manifest.json" />
+    <link rel="apple-touch-icon" href="/Images/icons/icon-192.png" />
+    <meta name="theme-color" content="#3D5A80" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <script src="/Scripts/pwa.js"></script>
+    <script src="/Scripts/idle-timeout.js"></script>
+    <asp:ContentPlaceHolder ID="HeadContent" runat="server" />
+</head>
+<body style="background:#f5f6f8;">
+    <form id="form1" runat="server">
+        <nav class="navbar navbar-dark bg-dark px-3">
+            <span class="navbar-brand mb-0 h1">Smart Campus</span>
+            <div class="d-flex align-items-center">
+                <a href="~/Default.aspx" runat="server" class="text-white text-decoration-none me-3">Home</a>
+                <a href="~/About.aspx" runat="server" class="text-white text-decoration-none me-3">About</a>
+                <asp:HyperLink ID="lnkManageDept" runat="server" NavigateUrl="~/Dashboards/ManageDepartment.aspx"
+                    CssClass="text-white text-decoration-none me-3" Text="Manage Department" Visible="false" />
+                <asp:HyperLink ID="lnkPlacements" runat="server" NavigateUrl="~/Placements/Placements.aspx"
+                    CssClass="text-white text-decoration-none me-3" Text="Placements" Visible="false" />
+            </div>
+            <div class="d-flex align-items-center text-white">
+                <span class="me-3">
+                    <asp:Literal ID="litUserInfo" runat="server" />
+                </span>
+                <asp:LinkButton ID="btnLogout" runat="server" CssClass="btn btn-outline-light btn-sm"
+                    Text="Logout" OnClick="btnLogout_Click" />
+            </div>
+        </nav>
+        <div class="container-fluid mt-4">
+            <asp:ContentPlaceHolder ID="MainContent" runat="server" />
+        </div>
+    </form>
+</body>
+</html>

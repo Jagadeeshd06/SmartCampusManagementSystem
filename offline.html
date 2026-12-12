@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Offline — Smart Campus</title>
+    <style>
+        body { font-family: -apple-system, Segoe UI, Roboto, sans-serif; background:#f5f6f8; color:#333;
+               display:flex; align-items:center; justify-content:center; height:100vh; margin:0; text-align:center; }
+        .box { max-width: 360px; padding: 24px; }
+        h1 { font-size: 1.3rem; margin-bottom: 8px; }
+        p { color: #666; font-size: 0.95rem; }
+        button { margin-top: 16px; padding: 10px 20px; background:#3D5A80; color:#fff; border:none; border-radius:6px; cursor:pointer; }
+    </style>
+</head>
+<body>
+    <div class="box">
+        <h1>You're offline</h1>
+        <p>Smart Campus needs a connection to load your dashboard and complaint data. Reconnect and try again.</p>
+        <button onclick="location.reload()">Retry</button>
+    </div>
+</body>
+</html>

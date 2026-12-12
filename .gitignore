@@ -1,0 +1,23 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userprefs
+
+# Build output
+bin/
+obj/
+*.pdb
+*.cache
+
+# Uploaded files (keep the folder, not the content)
+Uploads/Complaints/*
+!Uploads/Complaints/.gitkeep
+
+# Local config with real secrets
+Web.Local.config
+secrets.config
+
+# OS
+.DS_Store
+Thumbs.db
