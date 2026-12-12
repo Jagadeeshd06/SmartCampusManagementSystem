@@ -93,7 +93,7 @@ SmartCampusSystem/
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/<your-username>/SmartCampusSystem.git
+   git clone https://github.com/Jagadeeshd06/SmartCampusSystem.git
    ```
 
 2. **Create the database.** In SSMS, run these scripts in order:
@@ -131,18 +131,6 @@ You are forced to change this password on first login. Use the Admin Dashboard t
 
 ---
 
-## 📸 Screenshots
-
-_Add screenshots to the `screenshots/` folder and link them here._
-
-```md
-![Login](screenshots/login.png)
-![Student Dashboard](screenshots/student-dashboard.png)
-![Complaint Tracking](screenshots/tracking.png)
-```
-
----
-
 ## 🔒 Security
 
 Built-in protections:
@@ -177,7 +165,7 @@ Known limitations (good next steps before any real deployment):
 ## 👨‍💻 Author
 
 **<Your Name>**
-GitHub: [@Jagadeeshd06](https://github.com/Jagadeeshd06) · LinkedIn: [Jagadeesh Babu Daggupati]([https://linkedin.com/in/your-profile](https://www.linkedin.com/in/jagadeesh-babu-daggupati-179513273/))
+GitHub: [@Jagadeeshd06](https://github.com/Jagadeeshd06) · LinkedIn: [Jagadeesh Babu Daggupati](https://www.linkedin.com/in/jagadeesh-babu-daggupati-179513273/)
 
 ## 📄 License
 
